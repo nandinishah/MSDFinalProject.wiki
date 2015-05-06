@@ -17,9 +17,9 @@ Vectorized column "gname" and replaced with "gname.index"
 
 Workaround for columns with NAs: Refer "NAVector" for status of NAs
 
-1 column "natlty": assumed country of incidence
+1. column "natlty": assumed country of incidence
 
-2 
+2. asdfkjhsdklfnsd 
 
 
 
