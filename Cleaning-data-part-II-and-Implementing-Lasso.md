@@ -13,14 +13,23 @@ Final list --- "Iraq","Pakistan","Afghanistan","India","Philippines","Thailand".
 
 4) Removed INT columns with NA (-9) data.
 
-5) Vectorized column "gname" and replaced with "gname.index"
+5) Response variable: nvictim = nkill + nwound
 
-6) Workaround for columns with NAs: Refer "NAVector" for status of NAs
+6) Vectorized column "gname" and replaced with "gname.index"
+
+6) Workaround for columns with NAs: (Refer "NAVector" for status of NAs)
 
 a. column "natlty": assumed country of incidence
 
-b. asdfkjhsdklfnsd 
+b. column "guncertain1": deleted corresponding rows
 
+c. column "ishostkid1": deleted corresponding rows
+
+d. column "nvictim": deleted corresponding rows 
+
+e. column "nperp" and "nperpcap": based on BIC, AIC and other scores, not important column. Ignoring for now.
+
+f. column "weapsubtype1": trying linear regression to extrapolate the missing 4% data --- WIP
 
 
 
